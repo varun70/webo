@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-23T12:52:37.579Z",
+  "checkedAt": "2026-11-30T13:47:30.004Z",
   "tools": [
     {
       "name": "Nuclei",
@@ -34,8 +34,8 @@
     {
       "name": "OWASP ZAP",
       "category": "AppSec",
-      "version": "2.17.0",
-      "publishedAt": "2025-12-15T14:41:51Z",
+      "version": "2.17.1",
+      "publishedAt": "2026-11-29T16:02:47Z",
       "summary": "Intercepting proxy and dynamic application testing suite for owned or explicitly authorized apps.",
       "install": "docker run -u zap -p 8080:8080 ghcr.io/zaproxy/zaproxy:stable zap-webswing.sh",
       "source": {
@@ -43,7 +43,7 @@
         "repo": "zaproxy/zaproxy",
         "stripPrefix": "v",
         "url": "https://github.com/zaproxy/zaproxy",
-        "releaseUrl": "https://github.com/zaproxy/zaproxy/releases/tag/v2.17.0"
+        "releaseUrl": "https://github.com/zaproxy/zaproxy/releases/tag/v2.17.1"
       }
     },
     {
@@ -64,8 +64,8 @@
     {
       "name": "Semgrep",
       "category": "Code Review",
-      "version": "1.186.0",
-      "publishedAt": "2026-11-18T00:22:26Z",
+      "version": "1.187.0",
+      "publishedAt": "2026-11-24T21:39:31Z",
       "summary": "Static analysis for finding insecure patterns, dependency issues, and custom policy violations.",
       "install": "semgrep scan --config auto",
       "source": {
@@ -73,7 +73,7 @@
         "repo": "semgrep/semgrep",
         "stripPrefix": "v",
         "url": "https://github.com/semgrep/semgrep",
-        "releaseUrl": "https://github.com/semgrep/semgrep/releases/tag/v1.186.0"
+        "releaseUrl": "https://github.com/semgrep/semgrep/releases/tag/v1.187.0"
       }
     },
     {
@@ -124,8 +124,8 @@
     {
       "name": "Hashcat",
       "category": "Password Audit",
-      "version": "8.0.0",
-      "publishedAt": "2026-10-25T20:09:20Z",
+      "version": "8.1.0",
+      "publishedAt": "2026-11-30T06:55:02Z",
       "summary": "Password recovery and audit tool for owned hash sets and controlled security assessments.",
       "install": "hashcat --benchmark",
       "source": {
@@ -133,7 +133,7 @@
         "repo": "hashcat/hashcat",
         "stripPrefix": "v",
         "url": "https://github.com/hashcat/hashcat",
-        "releaseUrl": "https://github.com/hashcat/hashcat/releases/tag/v8.0.0"
+        "releaseUrl": "https://github.com/hashcat/hashcat/releases/tag/v8.1.0"
       }
     },
     {
@@ -169,8 +169,8 @@
     {
       "name": "Wazuh",
       "category": "Detection",
-      "version": "4.14.10",
-      "publishedAt": "2026-11-09T10:33:53Z",
+      "version": "4.14.11",
+      "publishedAt": "2026-11-25T15:19:41Z",
       "summary": "Security monitoring platform for endpoint telemetry, file integrity monitoring, alerts, and compliance checks.",
       "install": "systemctl status wazuh-agent",
       "source": {
@@ -178,7 +178,7 @@
         "repo": "wazuh/wazuh",
         "stripPrefix": "v",
         "url": "https://github.com/wazuh/wazuh",
-        "releaseUrl": "https://github.com/wazuh/wazuh/releases/tag/v4.14.10"
+        "releaseUrl": "https://github.com/wazuh/wazuh/releases/tag/v4.14.11"
       }
     },
     {
